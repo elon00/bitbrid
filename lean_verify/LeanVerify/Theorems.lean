@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms bitbrid_reentrancy_blocked
+#print axioms bitbrid_underpaid_rejected
+#print axioms bitbrid_zero_owner_rejected
+#print axioms bitbrid_mint_preserves_cap
+#print axioms bitbrid_mint_conserves_supply_diff
+end LeanVerify
